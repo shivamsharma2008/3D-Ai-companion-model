@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Elaina Browser Companion",
+  "version": "1.0.0",
+  "description": "Open ordinary websites explicitly requested through your authorized Elaina companion.",
+  "permissions": ["storage"],
+  "background": {"service_worker": "background.js", "type": "module"},
+  "externally_connectable": {"matches": ["https://elaina-ai-companion.vercel.app/*"]},
+  "action": {"default_popup": "popup.html"}
+}

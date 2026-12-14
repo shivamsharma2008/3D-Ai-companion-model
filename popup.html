@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elaina Browser Companion</title><link rel="stylesheet" href="popup.css"></head>
+<body><main><h1>Elaina Browser Companion</h1><p>Allow the Elaina site below to open ordinary websites you explicitly request.</p><p id="origin"></p>
+<label><input id="enabled" type="checkbox"> Enable Automatic Website Opening</label>
+<p id="status" role="status"></p><h2>Your extension ID</h2><input id="extension-id" aria-label="Extension ID" readonly><p>Copy this ID into Elaina → Settings → Permissions → Browser extension. Connect, then enable automatic opening there too.</p>
+<p>Only tab creation and local settings are used. No history, page content, microphone, cookies or API keys are read. Disable this switch to revoke access. Unusual destinations stay in the website's review flow.</p></main><script type="module" src="popup.js"></script></body></html>

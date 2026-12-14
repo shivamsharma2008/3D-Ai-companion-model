@@ -1,0 +1,8 @@
+node_modules
+desktop/node_modules
+desktop/release
+dist
+package-lock.json
+desktop/package-lock.json
+model-report.json
+src/character/referenceAnimations.ts
